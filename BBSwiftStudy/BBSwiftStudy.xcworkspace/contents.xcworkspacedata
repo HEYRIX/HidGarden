@@ -5,9 +5,9 @@
       location = "group:HelloSpace/HelloSpace.xcodeproj">
    </FileRef>
    <FileRef
-      location = "group:HelloSpace/../../SharedKit/SharedKit.xcodeproj">
+      location = "group:../../SharedCode.ObjC/SharedKit/SharedKit.xcodeproj">
    </FileRef>
    <FileRef
-      location = "group:HelloSpace/../../SharedReality/SharedReality.xcodeproj">
+      location = "group:../../SharedCode.ObjC/SharedReality/SharedReality.xcodeproj">
    </FileRef>
 </Workspace>

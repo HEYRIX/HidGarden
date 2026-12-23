@@ -25,7 +25,6 @@
 		A56F49012270163B00C6D6BE /* Bugly.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A56F49002270163B00C6D6BE /* Bugly.framework */; platformFilter = ios; settings = {ATTRIBUTES = (Weak, ); }; };
 		A5F579EA22658BF500D5EC8D /* CoreMotion.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A5F579E922658BF500D5EC8D /* CoreMotion.framework */; };
 		C103F36F306D541B003A881F /* SharedAssets.bundle in Resources */ = {isa = PBXBuildFile; fileRef = C103F36E306D541B003A881F /* SharedAssets.bundle */; };
-		C103F37D306D5457003A881F /* SharedReadMe.txt in Resources */ = {isa = PBXBuildFile; fileRef = C103F37C306D5457003A881F /* SharedReadMe.txt */; };
 		C112CA8D262E8FFD00C2C848 /* BDHotController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C112CA8C262E8FFD00C2C848 /* BDHotController.swift */; };
 		C13C789E21FDE9410074528A /* SceneAssets.scnassets in Resources */ = {isa = PBXBuildFile; fileRef = C13C789D21FDE9410074528A /* SceneAssets.scnassets */; };
 		C1594AAA223C91BA00F1F5D6 /* libresolv.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = C1594AA9223C91BA00F1F5D6 /* libresolv.tbd */; };
@@ -36,6 +35,7 @@
 		C173203726DF7AED0017A838 /* BDCheckManager+Crash.mm in Sources */ = {isa = PBXBuildFile; fileRef = C173203626DF7AED0017A838 /* BDCheckManager+Crash.mm */; };
 		C199EB602738FA5E004D7861 /* BDSolorController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C199EB5F2738FA5E004D7861 /* BDSolorController.swift */; };
 		C1A52B222E000002000000CC /* BDQrCodeHubController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1A52B222E000001000000CC /* BDQrCodeHubController.swift */; };
+		C1C314C530DB7634006C573B /* SharedReadMe.txt in Resources */ = {isa = PBXBuildFile; fileRef = C1C314C430DB7634006C573B /* SharedReadMe.txt */; };
 		C1CC1E52221AF22000BE9937 /* Climacons.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C1CC1E51221AF22000BE9937 /* Climacons.ttf */; };
 		C1DBA86A3035EC7200A10ADE /* BBHeartRateHttpHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1DBA8653035EC7200A10ADE /* BBHeartRateHttpHandler.swift */; };
 		C1DBA86B3035EC7200A10ADE /* BBHeartRateVideoRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C1DBA8663035EC7200A10ADE /* BBHeartRateVideoRenderer.swift */; };
@@ -85,7 +85,6 @@
 		A56F49002270163B00C6D6BE /* Bugly.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Bugly.framework; path = ../libCode/libStats/Bugly.framework; sourceTree = "<group>"; };
 		A5F579E922658BF500D5EC8D /* CoreMotion.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMotion.framework; path = System/Library/Frameworks/CoreMotion.framework; sourceTree = SDKROOT; };
 		C103F36E306D541B003A881F /* SharedAssets.bundle */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.plug-in"; name = SharedAssets.bundle; path = ../../libCode/SharedAssets.bundle; sourceTree = "<group>"; };
-		C103F37C306D5457003A881F /* SharedReadMe.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = SharedReadMe.txt; path = ../../DevContext/SharedReadMe.txt; sourceTree = "<group>"; };
 		C112CA8C262E8FFD00C2C848 /* BDHotController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = BDHotController.swift; path = Home/BDHotController.swift; sourceTree = "<group>"; };
 		C11E857F26284B9700C2ABAD /* HelloSpace.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = HelloSpace.entitlements; sourceTree = "<group>"; };
 		C13C789D21FDE9410074528A /* SceneAssets.scnassets */ = {isa = PBXFileReference; lastKnownFileType = wrapper.scnassets; path = SceneAssets.scnassets; sourceTree = "<group>"; };
@@ -99,6 +98,7 @@
 		C199EB5F2738FA5E004D7861 /* BDSolorController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BDSolorController.swift; path = MixReality/BDSolorController.swift; sourceTree = "<group>"; };
 		C1A52B222E000001000000CC /* BDQrCodeHubController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = BDQrCodeHubController.swift; path = Check/BDQrCodeHubController.swift; sourceTree = "<group>"; };
 		C1B1FE6625145E6400DFB83D /* CoreNFC.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreNFC.framework; path = System/Library/Frameworks/CoreNFC.framework; sourceTree = SDKROOT; };
+		C1C314C430DB7634006C573B /* SharedReadMe.txt */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = SharedReadMe.txt; path = ../../../SharedCode.ObjC/DevContext/SharedReadMe.txt; sourceTree = "<group>"; };
 		C1CC1E51221AF22000BE9937 /* Climacons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = Climacons.ttf; sourceTree = "<group>"; };
 		C1DBA8653035EC7200A10ADE /* BBHeartRateHttpHandler.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BBHeartRateHttpHandler.swift; sourceTree = "<group>"; };
 		C1DBA8663035EC7200A10ADE /* BBHeartRateVideoRenderer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BBHeartRateVideoRenderer.swift; sourceTree = "<group>"; };
@@ -230,8 +230,8 @@
 				A5E1B2592239E0CE006B17A8 /* AssetsBundle */,
 				C6E8E9251CFA9F1C00E518D9 /* Frameworks */,
 				C664B9CC1CFA9D5700A158D1 /* HelloSpace */,
-				C103F37C306D5457003A881F /* SharedReadMe.txt */,
 				C664B9CB1CFA9D5700A158D1 /* Products */,
+				C1C314C430DB7634006C573B /* SharedReadMe.txt */,
 			);
 			sourceTree = "<group>";
 		};
@@ -429,9 +429,9 @@
 				C664B9DA1CFA9D5800A158D1 /* Assets.xcassets in Resources */,
 				C1CC1E52221AF22000BE9937 /* Climacons.ttf in Resources */,
 				C664B9DD1CFA9D5800A158D1 /* LaunchScreen.storyboard in Resources */,
+				C1C314C530DB7634006C573B /* SharedReadMe.txt in Resources */,
 				C664B9D81CFA9D5800A158D1 /* Main.storyboard in Resources */,
 				C103F36F306D541B003A881F /* SharedAssets.bundle in Resources */,
-				C103F37D306D5457003A881F /* SharedReadMe.txt in Resources */,
 				C13C789E21FDE9410074528A /* SceneAssets.scnassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -701,7 +701,7 @@
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALID_ARCHS = "x86_64";
+				VALID_ARCHS = x86_64;
 			};
 			name = Debug;
 		};
@@ -737,7 +737,7 @@
 				SWIFT_OBJC_BRIDGING_HEADER = "HelloSpace/HelloSpace-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALID_ARCHS = "x86_64";
+				VALID_ARCHS = x86_64;
 			};
 			name = Release;
 		};
