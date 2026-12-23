@@ -1,0 +1,36 @@
+//
+//  HTPrefixHeader.pch
+//  HelloCode
+//
+//  Created by Heyrix@GMail.com on 2016-06-03.
+//  Copyright © 2016 HiX Studio. All rights reserved.
+//
+#ifndef HTPrefixHeader_pch
+#define HTPrefixHeader_pch
+
+    // Include any system framework and library headers here that should be included in all compilation units.
+    // You will also need to set the Prefix Header build setting of one or more of your targets to reference this file.
+    #ifdef __OBJC__
+//        #if __has_include(<Masonry/Masonry.h>)
+//            #import <Masonry/Masonry.h>
+//        #else
+//            #import "Masonry.h"
+//        #endif
+    
+        #if __has_include(<SharedKit/BDSharedKit.h>)
+            #import <SharedKit/BDSharedKit.h>
+            //#import <SharedKit/SharedKit-Swift.h>
+        #else
+        #endif
+        
+        #import <SharedKit/BDSharedKit.h>
+        //#import <SharedKit/SharedKit-Swift.h>
+        //#ifdef __OBJC__
+            //#import <SharedKit/BDSharedKit.h>
+            //#import <SharedControl/SharedControl.h>
+            //#import <SharedPlayer/SharedPlayer.h>
+            //#import <SharedComponent/BDSharedComponent.h>
+        //#endif
+
+    #endif
+#endif /* HTPrefixHeader_pch */
